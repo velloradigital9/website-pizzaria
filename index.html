@@ -1,0 +1,449 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Discover authentic Italian pizza at La Bella Pizza. Fresh ingredients, traditional recipes and unforgettable flavors.">
+
+    <title>La Bella Pizza | Authentic Italian Pizza</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">
+                La Bella <span>Pizza.</span>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Our Menu</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li>
+                    <a href="#menu" class="nav-button">Order Now</a>
+                </li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section class="hero" id="home">
+
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-content">
+
+                <span class="hero-label">
+                    AUTHENTIC ITALIAN FLAVORS
+                </span>
+
+                <h1>
+                    A Slice of <span>Italy</span><br>
+                    in Every Bite.
+                </h1>
+
+                <p>
+                    Discover the true taste of Italian tradition.
+                    Fresh ingredients, handcrafted dough and
+                    unforgettable flavors.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">
+                        Explore Our Menu
+                    </a>
+
+                    <a href="#about" class="btn btn-outline">
+                        Our Story
+                    </a>
+                </div>
+
+                <div class="hero-info">
+                    <span>★ 4.9 / 5</span>
+                    <span>Fresh Ingredients</span>
+                    <span>Made with Love</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FEATURES -->
+
+        <section class="features">
+
+            <div class="container features-grid">
+
+                <div class="feature">
+                    <div class="feature-icon">🍅</div>
+                    <h3>Fresh Ingredients</h3>
+                    <p>Only carefully selected ingredients.</p>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">🍕</div>
+                    <h3>Handmade Dough</h3>
+                    <p>Prepared fresh every single day.</p>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">❤️</div>
+                    <h3>Italian Tradition</h3>
+                    <p>Authentic recipes and passion.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MENU SECTION -->
+
+        <section class="menu-section section-padding" id="menu">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">OUR SPECIALTIES</span>
+                    <h2>Explore Our <span>Menu</span></h2>
+                    <p>
+                        Discover our selection of handcrafted
+                        pizzas made with love.
+                    </p>
+                </div>
+
+                <div class="menu-grid">
+
+                    <!-- MARGHERITA -->
+
+                    <article class="pizza-card">
+
+                        <div class="pizza-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=85"
+                                alt="Classic Margherita pizza"
+                                loading="lazy">
+                            <span class="pizza-tag">POPULAR</span>
+                        </div>
+
+                        <div class="pizza-details">
+                            <h3>Margherita</h3>
+                            <p>
+                                Tomato sauce, fresh mozzarella,
+                                basil and olive oil.
+                            </p>
+
+                            <div class="pizza-bottom">
+                                <span class="price">R$ 39,90</span>
+                                <button class="order-btn"
+                                    data-product="Margherita">
+                                    Order +
+                                </button>
+                            </div>
+                        </div>
+
+                    </article>
+
+
+                    <!-- PEPPERONI -->
+
+                    <article class="pizza-card">
+
+                        <div class="pizza-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=900&q=85"
+                                alt="Pepperoni pizza"
+                                loading="lazy">
+                        </div>
+
+                        <div class="pizza-details">
+                            <h3>Pepperoni</h3>
+                            <p>
+                                Tomato sauce, mozzarella
+                                and delicious pepperoni.
+                            </p>
+
+                            <div class="pizza-bottom">
+                                <span class="price">R$ 44,90</span>
+                                <button class="order-btn"
+                                    data-product="Pepperoni">
+                                    Order +
+                                </button>
+                            </div>
+                        </div>
+
+                    </article>
+
+
+                    <!-- FOUR CHEESE -->
+
+                    <article class="pizza-card">
+
+                        <div class="pizza-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?auto=format&fit=crop&w=900&q=85"
+                                alt="Four cheese pizza"
+                                loading="lazy">
+                        </div>
+
+                        <div class="pizza-details">
+                            <h3>Four Cheese</h3>
+                            <p>
+                                Mozzarella, parmesan,
+                                gorgonzola and cream cheese.
+                            </p>
+
+                            <div class="pizza-bottom">
+                                <span class="price">R$ 49,90</span>
+                                <button class="order-btn"
+                                    data-product="Four Cheese">
+                                    Order +
+                                </button>
+                            </div>
+                        </div>
+
+                    </article>
+
+
+                    <!-- VEGETARIAN -->
+
+                    <article class="pizza-card">
+
+                        <div class="pizza-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=900&q=85"
+                                alt="Italian vegetable pizza"
+                                loading="lazy">
+                        </div>
+
+                        <div class="pizza-details">
+                            <h3>Vegetarian</h3>
+                            <p>
+                                Fresh tomatoes, mushrooms,
+                                olives and mozzarella.
+                            </p>
+
+                            <div class="pizza-bottom">
+                                <span class="price">R$ 42,90</span>
+                                <button class="order-btn"
+                                    data-product="Vegetarian">
+                                    Order +
+                                </button>
+                            </div>
+                        </div>
+
+                    </article>
+
+
+                    <!-- SPECIALE -->
+
+                    <article class="pizza-card">
+
+                        <div class="pizza-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=900&q=85"
+                                alt="Special Italian pizza"
+                                loading="lazy">
+                        </div>
+
+                        <div class="pizza-details">
+                            <h3>Speciale</h3>
+                            <p>
+                                Special tomato sauce, mozzarella,
+                                ham and mushrooms.
+                            </p>
+
+                            <div class="pizza-bottom">
+                                <span class="price">R$ 47,90</span>
+                                <button class="order-btn"
+                                    data-product="Speciale">
+                                    Order +
+                                </button>
+                            </div>
+                        </div>
+
+                    </article>
+
+
+                    <!-- LA BELLA SPECIAL -->
+
+                    <article class="pizza-card">
+
+                        <div class="pizza-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=85"
+                                alt="Traditional Italian pizza"
+                                loading="lazy">
+                        </div>
+
+                        <div class="pizza-details">
+                            <h3>La Bella Special</h3>
+                            <p>
+                                Our signature pizza with
+                                carefully selected ingredients.
+                            </p>
+
+                            <div class="pizza-bottom">
+                                <span class="price">R$ 54,90</span>
+                                <button class="order-btn"
+                                    data-product="La Bella Special">
+                                    Order +
+                                </button>
+                            </div>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+
+        <section class="about-section section-padding" id="about">
+
+            <div class="container about-grid">
+
+                <div class="about-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1579751626657-72bc17010498?w=900"
+                        alt="Traditional Italian pizza preparation"
+                        loading="lazy">
+
+                    <div class="experience-badge">
+                        <strong>100%</strong>
+                        <span>Made with Love</span>
+                    </div>
+                </div>
+
+                <div class="about-content">
+
+                    <span class="section-label">OUR STORY</span>
+
+                    <h2>
+                        Passion for Pizza,
+                        <span>Love for Tradition.</span>
+                    </h2>
+
+                    <p>
+                        At La Bella Pizza, we believe that great
+                        food brings people together.
+                    </p>
+
+                    <p>
+                        Inspired by Italian culinary traditions,
+                        we combine fresh ingredients, handcrafted
+                        dough and a passion for creating memorable
+                        experiences.
+                    </p>
+
+                    <a href="#contact" class="btn btn-primary">
+                        Get in Touch
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+
+        <section class="contact-section section-padding" id="contact">
+
+            <div class="container contact-content">
+
+                <span class="section-label">COME VISIT US</span>
+
+                <h2>Good Pizza. Great Moments.</h2>
+
+                <p>
+                    Have a question or want to place an order?
+                    We would love to hear from you.
+                </p>
+
+                <a href="#" class="btn btn-primary whatsapp-link">
+                    Contact Us on WhatsApp
+                </a>
+
+                <div class="contact-info">
+
+                    <div>
+                        <strong>Opening Hours</strong>
+                        <span>Monday - Sunday</span>
+                        <span>6:00 PM - 11:00 PM</span>
+                    </div>
+
+                    <div>
+                        <strong>Location</strong>
+                        <span>Your City, Brazil</span>
+                        <span>Address to be updated</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <a href="#home" class="logo">
+                La Bella <span>Pizza.</span>
+            </a>
+
+            <p>
+                © <span id="current-year"></span>
+                La Bella Pizza. All rights reserved.
+            </p>
+
+            <a href="#home" class="back-top">Back to top ↑</a>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
